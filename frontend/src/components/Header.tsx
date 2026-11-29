@@ -8,6 +8,7 @@ export const Header = () => (
       <nav className="rt-nav">
         <Link to="/">Главная</Link>
         <a href="/#blocks">Блоки упражнений</a>
+        <Link to="/cabinet">Личный кабинет</Link>
       </nav>
     </div>
   </header>

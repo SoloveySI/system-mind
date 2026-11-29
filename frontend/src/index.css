@@ -974,3 +974,118 @@ input {
   font-size: 0.9rem;
   font-weight: 600;
 }
+
+/* ===== Личный кабинет ===== */
+.rt-cabinet-lead {
+  margin: 12px auto 0;
+}
+.rt-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+.rt-stat {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.rt-stat-num {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 2.2rem;
+  line-height: 1.1;
+  color: var(--accent);
+}
+.rt-stat-num small {
+  font:
+    500 1rem "Jost",
+    sans-serif;
+  color: var(--muted);
+}
+.rt-stat-label {
+  color: var(--muted);
+  font-weight: 500;
+}
+.rt-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.rt-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  padding: clamp(20px, 3vw, 32px);
+}
+.rt-panel h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+.rt-panel .rt-hint-text {
+  margin-bottom: 16px;
+}
+.rt-chart {
+  position: relative;
+  height: 300px;
+}
+.rt-attempts {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rt-attempt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px;
+  background: var(--bg);
+  border-radius: 16px;
+}
+.rt-attempt strong {
+  display: block;
+}
+.rt-attempt-meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.rt-score-badge {
+  flex: none;
+  min-width: 64px;
+  text-align: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+.rt-score-badge.is-high {
+  background: #dff3e5;
+  color: #1f6b3a;
+}
+.rt-score-badge.is-mid {
+  background: #fbefc9;
+  color: #8a5d00;
+}
+.rt-score-badge.is-low {
+  background: #fadcd5;
+  color: #9c2f1c;
+}
+@media (max-width: 700px) {
+  .rt-panels {
+    grid-template-columns: 1fr;
+  }
+  .rt-chart {
+    height: 260px;
+  }
+}

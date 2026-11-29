@@ -21,6 +21,9 @@ export const Footer = () => (
             <li>
               <a href="/#blocks">Блоки упражнений</a>
             </li>
+            <li>
+              <Link to="/cabinet">Личный кабинет</Link>
+            </li>
           </ul>
         </div>
       </div>
