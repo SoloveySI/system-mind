@@ -5,6 +5,7 @@ import { userRoutes } from "./routes/user.routes.js";
 import { exerciseRoutes } from "./routes/exercise.routes.js";
 import { catalogRoutes } from "./routes/catalog.routes.js";
 import { submissionRoutes } from "./routes/submission.routes.js";
+import { statsRoutes } from "./routes/stats.routes.js";
 import { errorHandler } from "./middleware/error.middleware.js";
 
 const app = express();
@@ -18,6 +19,7 @@ app.use(userRoutes);
 app.use(exerciseRoutes);
 app.use(catalogRoutes);
 app.use(submissionRoutes);
+app.use(statsRoutes);
 
 // Централизованная обработка ошибок
 app.use(errorHandler);
