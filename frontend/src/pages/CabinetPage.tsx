@@ -86,9 +86,9 @@ export const CabinetPage = () => {
                 <section className="rt-panel">
                   <h3>Динамика результатов</h3>
                   <p className="rt-hint-text">
-                    Последние {stats.history.length} попыток
+                    Последние {Math.min(20, stats.history.length)} попыток
                   </p>
-                  <ScoreLineChart attempts={stats.history} />
+                  <ScoreLineChart attempts={stats.history.slice(-20)} />
                 </section>
                 <section className="rt-panel">
                   <h3>Результат по блокам</h3>

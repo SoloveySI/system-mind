@@ -6,9 +6,11 @@ export const Header = () => (
     <div className="rt-wrap">
       <Logo tagline />
       <nav className="rt-nav">
-        <Link to="/">Главная</Link>
         <a href="/#blocks">Блоки упражнений</a>
         <Link to="/cabinet">Личный кабинет</Link>
+        <a className="rt-nav-cta" href="/#blocks">
+          Начать тренировку
+        </a>
       </nav>
     </div>
   </header>
