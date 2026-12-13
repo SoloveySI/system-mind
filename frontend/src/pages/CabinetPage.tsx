@@ -5,6 +5,7 @@ import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { ScoreLineChart } from "../components/charts/ScoreLineChart";
 import { BlockBarChart } from "../components/charts/BlockBarChart";
+import catWow from "../assets/cat-wow.png";
 
 const scoreClass = (score: number) =>
   score >= 80 ? "is-high" : score >= 50 ? "is-mid" : "is-low";
@@ -38,10 +39,13 @@ export const CabinetPage = () => {
 
           {empty && (
             <div className="rt-empty">
-              <p>
-                Пока нет ни одной попытки. Пройдите первое упражнение, и здесь
-                появятся графики.
-              </p>
+              <img
+                className="rt-empty-cat"
+                src={catWow}
+                alt=""
+                aria-hidden="true"
+              />
+              <p>Пока нет ни одной попытки.</p>
               <Link className="rt-btn" to="/#blocks">
                 Выбрать упражнение
               </Link>

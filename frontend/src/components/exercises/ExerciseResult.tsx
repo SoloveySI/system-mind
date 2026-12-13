@@ -5,6 +5,9 @@ import type {
   SubmitResult,
   TaskContent,
 } from "../../types/catalog";
+import catAha from "../../assets/cat-aha.png";
+import catHmm from "../../assets/cat-hmm.png";
+import catWhy from "../../assets/cat-why.png";
 
 interface ExerciseResultProps {
   content: TaskContent;
@@ -12,6 +15,9 @@ interface ExerciseResultProps {
   userAnswer: unknown;
 }
 
+// Кот по результату: «ага!» при 100%, задумчивый при хорошем, «почему?» при низком
+const catFor = (score: number) =>
+  score === 100 ? catAha : score >= 50 ? catHmm : catWhy;
 const verdict = (score: number) =>
   score === 100
     ? "Отлично!"
@@ -29,6 +35,12 @@ export const ExerciseResult = ({
     <div className={`rt-score ${result.isCorrect ? "is-right" : ""}`}>
       <span className="rt-score-num">{result.score}%</span>
       <span className="rt-score-text">{verdict(result.score)}</span>
+      <img
+        className="rt-result-cat"
+        src={catFor(result.score)}
+        alt=""
+        aria-hidden="true"
+      />
     </div>
 
     {content.template === "choice" && (

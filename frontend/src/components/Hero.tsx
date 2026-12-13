@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { HeroLeaves } from "./HeroLeaves";
+import heroImg from "../assets/hero.jpg";
 
 export const Hero = () => (
   <section className="rt-hero" id="top">
@@ -25,8 +25,8 @@ export const Hero = () => (
             </Link>
           </div>
         </div>
-        <div className="rt-hero-art" aria-hidden="true">
-          <HeroLeaves />
+        <div className="rt-hero-art">
+          <img src={heroImg} alt="Сеть связанных идей под лупой" />
         </div>
       </div>
     </div>
