@@ -111,9 +111,14 @@ const ClassifyBreakdown = ({
 }) => {
   const label = (value: string | undefined) =>
     content.options.find((o) => o.value === value)?.label ?? "—";
+  const byId = new Map(details.items.map((i) => [i.id, i]));
+  const ordered = content.items.flatMap((it) => {
+    const d = byId.get(it.id);
+    return d ? [d] : [];
+  });
   return (
     <ul className="rt-breakdown">
-      {details.items.map((item) => (
+      {ordered.map((item) => (
         <li
           key={item.id}
           className={`rt-result-row ${item.correct ? "is-right" : "is-wrong"}`}
