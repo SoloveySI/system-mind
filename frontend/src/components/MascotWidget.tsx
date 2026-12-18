@@ -13,6 +13,7 @@ export const MascotWidget: React.FC<MascotWidgetProps> = ({
 }) => {
   return (
     <div
+      data-mascot={mascotId}
       style={{
         backgroundColor: "#eae1d6",
         borderRadius: "16px",
